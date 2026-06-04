@@ -1,0 +1,10 @@
+{
+  "name": "MediMind",
+  "description": "Smart pill reminders, prescription scanning, and medication tracker",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
